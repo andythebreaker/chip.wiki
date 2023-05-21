@@ -16,6 +16,8 @@ https://github.com/andythebreaker/chip/releases/tag/v0.0.2
 
 ![圖片](https://github.com/andythebreaker/chip/assets/43373581/2ecb5011-e94e-4856-8f7c-2b2c3bb96f59)
 
+上圖的 1 scale 到 $10^8$ ，定義域: 32-int ( min ~ max )，值域: $-1~+1$
+
 ## 驗證
 
 ### 驗證(中間區)
