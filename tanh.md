@@ -1,6 +1,25 @@
+## 檔案
 
+### 位址
 
-驗證
+### 版本管理
+
+## 邏輯
+
+![圖片](https://github.com/andythebreaker/chip/assets/43373581/3e4dcf8c-3b77-4afa-8454-60d369b8f976)
+
+![圖片](https://github.com/andythebreaker/chip/assets/43373581/2ecb5011-e94e-4856-8f7c-2b2c3bb96f59)
+
+## 驗證
+
+### 驗證(中間區)
 
 ![圖片](https://github.com/andythebreaker/chip/assets/43373581/c1557d8a-e106-4d23-8604-25e0cebf53bd)
+
+### 驗證外區(請忽略中間區錯誤)
+
+![圖片](https://github.com/andythebreaker/chip/assets/43373581/aa3511c5-9e6c-4d4a-bdac-06b2923398e7)
+
+### 驗證檔案
+
 [check_tanh_after reabse.xlsx](https://github.com/andythebreaker/chip/files/11524873/check_tanh_after.reabse.xlsx)
