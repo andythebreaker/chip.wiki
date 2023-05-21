@@ -14,7 +14,7 @@
 
 - todo...
 
-所以採用將32bit float 乘以$10^8$ 變成 32 bit int 不失準確性
+所以採用將32bit float 乘以 $10^8$ 變成 32 bit int 不失準確性
 
 #### what is the h/w struct? it is unclear.
 
