@@ -4,6 +4,8 @@
 
 https://github.com/andythebreaker/chip/tree/master/tanh_module_workspace
 
+![圖片](https://github.com/andythebreaker/chip/assets/43373581/64ee35b5-4490-4a52-8127-567ad58059d0)
+
 ### 版本管理
 
 https://github.com/andythebreaker/chip/releases/tag/v0.0.2
