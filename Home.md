@@ -16,6 +16,8 @@
 
 所以採用將32bit float 乘以 $10^8$ 變成 32 bit int 不失準確性
 
+因為小數點都是下到8位
+
 #### what is the h/w struct? it is unclear.
 
 #### is the tanh 精準?
