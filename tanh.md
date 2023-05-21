@@ -2,7 +2,11 @@
 
 ### 位址
 
+https://github.com/andythebreaker/chip/tree/master/tanh_module_workspace
+
 ### 版本管理
+
+https://github.com/andythebreaker/chip/releases/tag/v0.0.2
 
 ## 邏輯
 
