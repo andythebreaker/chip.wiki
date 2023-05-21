@@ -20,6 +20,16 @@
 
 ![圖片](https://github.com/andythebreaker/chip/assets/43373581/aa3511c5-9e6c-4d4a-bdac-06b2923398e7)
 
+### 說明
+
+把 mid area + outer area 就是了，其他驗證csv檔案如附
+
 ### 驗證檔案
 
 [check_tanh_after reabse.xlsx](https://github.com/andythebreaker/chip/files/11524873/check_tanh_after.reabse.xlsx)
+
+#### 其他驗證檔案
+
+[check_tanh.zip](https://github.com/andythebreaker/chip/files/11524882/check_tanh.zip)
+
+
