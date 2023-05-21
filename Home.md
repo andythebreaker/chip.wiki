@@ -1,1 +1,1 @@
-Welcome to the chip wiki!
+# 關於各模組資料請參見側欄(展開)
