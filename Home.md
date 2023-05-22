@@ -63,6 +63,10 @@ LSTM生成文章
 
 ## 產出結果的範例
 
+![圖片](https://github.com/andythebreaker/chip/assets/43373581/f70eda29-6e25-41b2-924e-d1b9175fdc8b)
+
+- [ ] todo:use text instead of pic.
+
 ## 評估結果好壞的方法
 
 TODO...
