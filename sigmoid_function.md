@@ -62,3 +62,6 @@ https://www.researchgate.net/publication/224535485_Efficient_hardware_implementa
 https://ieeexplore.ieee.org/document/7019273
 
 https://www.researchgate.net/publication/224570545_Artificial_neural_networks_activation_function_HDL_coder?enrichId=rgreq-a63e1b4513bf444d4f8bb810ce066dd1-XXX&enrichSource=Y292ZXJQYWdlOzIyNDU3MDU0NTtBUzoxMDE1MzUxMTk4MzkyMzVAMTQwMTIxOTI2NzI3NA%3D%3D&el=1_x_3&_esc=publicationCoverPdf
+
+
+![圖片](https://github.com/andythebreaker/chip/assets/43373581/52e61552-55db-452c-966b-f5862aeff630)
