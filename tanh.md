@@ -40,4 +40,5 @@ https://github.com/andythebreaker/chip/releases/tag/v0.0.2
 
 [check_tanh.zip](https://github.com/andythebreaker/chip/files/11524882/check_tanh.zip)
 
+![圖片](https://github.com/andythebreaker/chip/assets/43373581/b030d8bb-3928-4351-a3e3-01da02e7a456)
 
